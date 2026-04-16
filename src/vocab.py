@@ -39,7 +39,7 @@ class Vocab:
     def decode(self, indices):
         return [self.idx_to_token.get(idx, "<UNK>") for idx in indices]
     
-    def __len_(self):
+    def __len__(self):
         return len(self.token_to_idx)
     
     
